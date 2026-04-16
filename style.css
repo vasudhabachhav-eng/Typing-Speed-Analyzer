@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  background: #1e1e2f;
+  padding: 20px;
+  width: 450px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+textarea {
+  width: 100%;
+  height: 100px;
+  margin-top: 10px;
+}
+.hidden { display: none; }
+
+.light {
+  background: #f4f4f4;
+  color: black;
+}

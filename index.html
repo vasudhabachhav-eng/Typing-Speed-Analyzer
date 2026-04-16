@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Typing Speed Analyzer Pro</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Typing Speed Analyzer 🚀</h1>
+
+  <div class="top">
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <p id="quote"></p>
+
+  <textarea id="input" placeholder="Start typing..."></textarea>
+
+  <div class="stats">
+    <span>⏱ Time: <b id="time">60</b></span>
+    <span>⚡ WPM: <b id="wpm">0</b></span>
+    <span>🎯 Accuracy: <b id="accuracy">0</b>%</span>
+  </div>
+
+  <button onclick="restartTest()">Restart</button>
+</div>
+
+<!-- Result -->
+<div id="resultBox" class="hidden">
+  <h2>Result 📊</h2>
+  <p>WPM: <span id="finalWpm"></span></p>
+  <p>Accuracy: <span id="finalAcc"></span>%</p>
+  <button onclick="restartTest()">Try Again</button>
+</div>
+
+<!-- History -->
+<h3>📊 History</h3>
+<table id="historyTable"></table>
+
+<h3>🏆 Leaderboard</h3>
+<ul id="leaderboard"></ul>
+
+<button onclick="clearHistory()">Clear Data</button>
+
+<!-- Chart -->
+<h3>📈 Progress Chart</h3>
+<canvas id="chart"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
